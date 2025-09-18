@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform</title>
+    <style>
+        body {
+            display: grid;
+            row-gap: 4cm;
+        }
+
+        .translate #t1 {
+            border: 2px solid;
+            width: 4cm;
+            height: 4cm;
+            background-color: cadetblue;
+            text-align: center;
+            transform: translate(-0.5cm, 0.3cm);
+        }
+
+        .rotate #r1 {
+            border: 2px solid;
+            width: 4cm;
+            height: 4cm;
+            background-color: cornflowerblue;
+            text-align: center;
+            transform: rotatex(30deg);
+            transform: rotatey(30deg);
+            transform: rotatez(30deg);
+            transform: rotate(30deg) translate(2cm);
+        }
+
+        .scale #s1 {
+            border: 2px solid;
+            width: 4cm;
+            height: 4cm;
+            background-color: darkgoldenrod;
+            text-align: center;
+            transform: scaleX(1.5);
+            transform: scaley(1.5);
+            transform: scalez(1.5);
+            transform: scale(1.5) translate(2cm);
+        }
+
+        .skew>#k1 {
+            border: 2px solid;
+            width: 4cm;
+            height: 4cm;
+            background-color: darkmagenta;
+            text-align: center;
+            transform: skewX(30deg);
+            transform: skewY(30deg);
+            transform: skew(30deg) translate(1cm);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="translate">
+        <div id="t1">Translate</div>
+    </div>
+    <div class="rotate">
+        <div id="r1">Rotate</div>
+    </div>
+    <div class="scale">
+        <div id="s1">scale</div>
+    </div>
+    <div class="skew">
+        <div id="k1">skew</div>
+    </div>
+</body>
+
+</html>
